@@ -1,5 +1,6 @@
 ifndef::env-github[:icons: font]
-:toc: preamble
+:toc: macro
+:toc-title:
 :toclevels: 2
 :sectanchors:
 
@@ -38,6 +39,15 @@ Modern GNU Info reader — upstreamable `info` replacement with a clean TUI.
 link:https://github.com/openshellorg/info/issues[Report Bug] ·
 link:https://github.com/openshellorg/info/issues[Request Feature]
 endif::[]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 == About The Project
 
