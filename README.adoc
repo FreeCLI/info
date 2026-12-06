@@ -8,36 +8,36 @@ ifdef::env-github[]
 ++++
 <a id="readme-top"></a>
 <div align="center">
-<a href="https://github.com/openshellorg/info/graphs/contributors"><img src="https://img.shields.io/github/contributors/openshellorg/info.svg?style=for-the-badge" alt="Contributors"></a>
-<a href="https://github.com/openshellorg/info/network/members"><img src="https://img.shields.io/github/forks/openshellorg/info.svg?style=for-the-badge" alt="Forks"></a>
-<a href="https://github.com/openshellorg/info/stargazers"><img src="https://img.shields.io/github/stars/openshellorg/info.svg?style=for-the-badge" alt="Stars"></a>
-<a href="https://github.com/openshellorg/info/issues"><img src="https://img.shields.io/github/issues/openshellorg/info.svg?style=for-the-badge" alt="Issues"></a>
-<a href="https://github.com/openshellorg/info/blob/main/LICENSE"><img src="https://img.shields.io/github/license/openshellorg/info.svg?style=for-the-badge" alt="License"></a>
+<a href="https://github.com/FreeCLI/info/graphs/contributors"><img src="https://img.shields.io/github/contributors/FreeCLI/info.svg?style=for-the-badge" alt="Contributors"></a>
+<a href="https://github.com/FreeCLI/info/network/members"><img src="https://img.shields.io/github/forks/FreeCLI/info.svg?style=for-the-badge" alt="Forks"></a>
+<a href="https://github.com/FreeCLI/info/stargazers"><img src="https://img.shields.io/github/stars/FreeCLI/info.svg?style=for-the-badge" alt="Stars"></a>
+<a href="https://github.com/FreeCLI/info/issues"><img src="https://img.shields.io/github/issues/FreeCLI/info.svg?style=for-the-badge" alt="Issues"></a>
+<a href="https://github.com/FreeCLI/info/blob/main/LICENSE"><img src="https://img.shields.io/github/license/FreeCLI/info.svg?style=for-the-badge" alt="License"></a>
 <br />
-<h3 align="center">info – Open ShellOrg Info TUI</h3>
+<h3 align="center">info – FreeCLI Info TUI</h3>
 <p align="center">
 Modern GNU Info reader — upstreamable `info` replacement with a clean TUI.<br />
-<a href="https://github.com/openshellorg/info/issues">Report Bug</a>
+<a href="https://github.com/FreeCLI/info/issues">Report Bug</a>
 &middot;
-<a href="https://github.com/openshellorg/info/issues">Request Feature</a>
+<a href="https://github.com/FreeCLI/info/issues">Request Feature</a>
 </p>
 </div>
 ++++
 endif::[]
 
 ifndef::env-github[]
-image:https://img.shields.io/github/contributors/openshellorg/info.svg?style=for-the-badge[Contributors,link=https://github.com/openshellorg/info/graphs/contributors]
-image:https://img.shields.io/github/forks/openshellorg/info.svg?style=for-the-badge[Forks,link=https://github.com/openshellorg/info/network/members]
-image:https://img.shields.io/github/stars/openshellorg/info.svg?style=for-the-badge[Stars,link=https://github.com/openshellorg/info/stargazers]
-image:https://img.shields.io/github/issues/openshellorg/info.svg?style=for-the-badge[Issues,link=https://github.com/openshellorg/info/issues]
-image:https://img.shields.io/github/license/openshellorg/info.svg?style=for-the-badge[License,link=https://github.com/openshellorg/info/blob/main/LICENSE]
+image:https://img.shields.io/github/contributors/FreeCLI/info.svg?style=for-the-badge[Contributors,link=https://github.com/FreeCLI/info/graphs/contributors]
+image:https://img.shields.io/github/forks/FreeCLI/info.svg?style=for-the-badge[Forks,link=https://github.com/FreeCLI/info/network/members]
+image:https://img.shields.io/github/stars/FreeCLI/info.svg?style=for-the-badge[Stars,link=https://github.com/FreeCLI/info/stargazers]
+image:https://img.shields.io/github/issues/FreeCLI/info.svg?style=for-the-badge[Issues,link=https://github.com/FreeCLI/info/issues]
+image:https://img.shields.io/github/license/FreeCLI/info.svg?style=for-the-badge[License,link=https://github.com/FreeCLI/info/blob/main/LICENSE]
 
-= info – Open ShellOrg Info TUI
+= info – FreeCLI Info TUI
 
 Modern GNU Info reader — upstreamable `info` replacement with a clean TUI.
 
-link:https://github.com/openshellorg/info/issues[Report Bug] ·
-link:https://github.com/openshellorg/info/issues[Request Feature]
+link:https://github.com/FreeCLI/info/issues[Report Bug] ·
+link:https://github.com/FreeCLI/info/issues[Request Feature]
 endif::[]
 
 ++++
@@ -51,14 +51,14 @@ toc::[]
 
 == About The Project
 
-A modern terminal UI for GNU Info manuals. Separate from link:https://github.com/openshellorg/prohelp[prohelp] so it can be proposed upstream as an `info` replacement without dragging progressive-help / SDL into Texinfo politics.
+A modern terminal UI for GNU Info manuals. Separate from link:https://github.com/FreeCLI/prohelp[prohelp] so it can be proposed upstream as an `info` replacement without dragging progressive-help / SDL into Texinfo politics.
 
 * Read installed `.info` files (and fall back to `man` when useful).
 * Clean Top chrome — suppress the noisy `File: … Node: Top` header on the dir/Top landing unless a manual was requested.
 * Prefer Overview / Description / Introduction content before Copyright / Copying / License.
 * Mouse-capable TUI via link:https://code.dlang.org/packages/opentui-d[opentui-d].
 * Non-TTY dump mode for pipes.
-* Emit short orientation SDL for link:https://github.com/openshellorg/about[about] / `help --orient`.
+* Emit short orientation SDL for link:https://github.com/FreeCLI/about[about] / `help --orient`.
 
 ++++
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
@@ -90,8 +90,8 @@ dub build
 ++++
 == See also
 
-* link:https://github.com/openshellorg/prohelp[prohelp] — progressive CLI help + global `help`
-* link:https://github.com/openshellorg/about[about] — machine orientation + `about <cmd>` cards
+* link:https://github.com/FreeCLI/prohelp[prohelp] — progressive CLI help + global `help`
+* link:https://github.com/FreeCLI/about[about] — machine orientation + `about <cmd>` cards
 * GNU Texinfo / classic `info`
 
 == License
@@ -103,10 +103,10 @@ MIT — see link:LICENSE[].
 ++++
 == Contact
 
-Open Shell Org — openshell@devcentr.org
+FreeCLI — openshell@devcentr.org
 
-* Project: https://github.com/openshellorg/info
-* Site: https://openshellorg.github.io
+* Project: https://github.com/FreeCLI/info
+* Site: https://freecli.org
 
 ++++
 <p align="right">(<a href="#readme-top">back to top</a>)</p>

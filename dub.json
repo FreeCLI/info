@@ -1,9 +1,9 @@
 {
     "name": "info",
-    "description": "OpenShellOrg Info TUI — modern reader for GNU Info manuals (upstreamable info replacement)",
-    "authors": ["OpenShellOrg"],
+    "description": "FreeCLI Info TUI — modern reader for GNU Info manuals (upstreamable info replacement)",
+    "authors": ["FreeCLI"],
     "license": "MIT",
-    "homepage": "https://github.com/openshellorg/info",
+    "homepage": "https://github.com/FreeCLI/info",
     "targetType": "executable",
     "targetName": "info",
     "dependencies": {

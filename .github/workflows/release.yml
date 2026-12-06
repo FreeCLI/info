@@ -97,7 +97,7 @@ jobs:
           body: |
             ## info ${{ steps.ver.outputs.version }}
 
-            OpenShellOrg Info TUI — modern GNU Info reader.
+            FreeCLI Info TUI — modern GNU Info reader.
 
             ### Binaries
 
@@ -107,6 +107,6 @@ jobs:
 
             TUI needs OpenTUI native libs beside the binary (see README). `--dump` / `--orient` work without them.
 
-            See [CHANGELOG.adoc](https://github.com/openshellorg/info/blob/main/CHANGELOG.adoc).
+            See [CHANGELOG.adoc](https://github.com/FreeCLI/info/blob/main/CHANGELOG.adoc).
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
