@@ -1,4 +1,8 @@
-= 2026-07-25 — Initial Info TUI
+= 2026-07-25
+:hide-page:
+:navtree-parent: changelog.adoc
+
+== Initial Info TUI
 
 First landing of `openshellorg/info`:
 

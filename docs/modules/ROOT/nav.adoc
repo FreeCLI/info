@@ -2,3 +2,4 @@
 * xref:usage.adoc[Usage]
 * xref:orientation.adoc[Orientation SDL]
 * xref:build.adoc[Build]
+* xref:changelog.adoc[Changelog]

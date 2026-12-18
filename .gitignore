@@ -6,8 +6,6 @@
 !dub.json
 !source/
 !source/**
-!changelog-details/
-!changelog-details/**
 !.github/
 !.github/**
 !docs/
